@@ -1,5 +1,3 @@
-# Wireflow
-
 # Analyseren
 Hier vindt je mijn beschrijving wie de gebruiker is en voor wie ik een Wireflow ga tekenen. Met een User story ga ik mijn interactie beschrijven die ik wil ontwerpen.
 
