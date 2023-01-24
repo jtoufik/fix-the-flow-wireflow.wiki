@@ -12,3 +12,5 @@ Aanpak
 
 # Ontwerpen
 Hier ga ik mijn Wire-flow tekenen die alle mogelijke output, de belangrijkste user-flow en de interactie duidelijk maakt. Een Wire-flow toont opeenvolgende wireframes die verschillende states/schermen tonen, op basis van de interactie.
+
+![image](https://user-images.githubusercontent.com/112856590/214271600-95302507-4ba3-4f7c-99cc-b61beca90d7e.png)
